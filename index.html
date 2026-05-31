@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pity</title>
+  <meta name="description" content="Legal and support pages for Pity, a gacha pull tracker for iPhone.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #101522;
+      --fg: #f8f4ee;
+      --muted: #b8beca;
+      --line: #30394b;
+      --card: #172033;
+      --accent: #eb487a;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #17465a 0, transparent 36%),
+                  radial-gradient(circle at 82% 80%, #672445 0, transparent 40%),
+                  var(--bg);
+      color: var(--fg);
+      line-height: 1.58;
+    }
+    main {
+      width: min(820px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 64px 0 80px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(42px, 8vw, 72px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 17px;
+    }
+    a { color: var(--fg); }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 32px;
+    }
+    .card {
+      display: block;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: color-mix(in srgb, var(--card) 88%, transparent);
+      text-decoration: none;
+    }
+    .card strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--fg);
+      font-size: 19px;
+    }
+    .note {
+      margin-top: 36px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--accent);
+      background: color-mix(in srgb, var(--card) 76%, transparent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pity</h1>
+    <p>Pity is an iPhone-native gacha pull tracker for pity counters, screenshot import, widgets, Apple Watch glance, and local-first history.</p>
+    <div class="links">
+      <a class="card" href="privacy/">
+        <strong>Privacy Policy</strong>
+        How Pity handles pull history, screenshots, iCloud sync, purchases, and analytics.
+      </a>
+      <a class="card" href="support/">
+        <strong>Support</strong>
+        Help with import, purchases, iCloud sync, and troubleshooting.
+      </a>
+    </div>
+    <p class="note">Pity is not affiliated with, endorsed by, or sponsored by HoYoverse, miHoYo, COGNOSPHERE, or KURO GAMES.</p>
+  </main>
+</body>
+</html>
